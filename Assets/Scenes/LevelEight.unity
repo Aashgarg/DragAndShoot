@@ -1024,6 +1024,34 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[0].x
+      value: 0.0022506826
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[0].y
+      value: 0.48507857
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[1].x
+      value: -0.4077201
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[1].y
+      value: -0.31342477
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[2].x
+      value: 0.40321863
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796132251718072914, guid: 8fd05d9bc41f6964d8ae28a4df821da0, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[2].y
+      value: -0.29992053
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
